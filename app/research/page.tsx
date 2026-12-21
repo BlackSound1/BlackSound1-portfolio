@@ -1,4 +1,5 @@
 import posthog from "posthog-js";
+import { preload } from "react-dom";
 
 import SocialLinksSection from "@/components/sections/SocialLinksSection";
 import Heading from "@/components/ui/Heading";
@@ -6,6 +7,10 @@ import PDF_Viewer from "@/components/ui/PDFViewer";
 
 export default function Research() {
   posthog.capture("$pageview", { page: "research" });
+
+  // Start the PDF download alongside the viewer's JS instead of after it.
+  preload("/static/PDFs/ewaste-report.pdf", { as: "fetch", crossOrigin: "anonymous" });
+
   return (
     <section id="research-section" data-testid="research-section" className="space-y-5">
       <Heading level={1} text="Research" />

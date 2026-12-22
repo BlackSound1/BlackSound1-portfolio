@@ -27,6 +27,14 @@ help:
 version:
     @echo "$(node -p "require('./package.json').version")"
 
+# Bump the package version
+[group('Utilities')]
+[arg('type', pattern='major|minor|patch')]
+[arg('dry', long='dry-run', short='d', value='--dry-run')]
+bump type dry='':
+    @echo "Bumping {{ type }} version..."
+    @pnpm version {{ type }} {{ dry }}
+
 # Unit tests
 [group('Testing')]
 [arg('watch', long, short='w', value='--watch')]

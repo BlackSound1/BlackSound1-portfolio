@@ -22,7 +22,7 @@ export default function PDFViewerInner({ file, onReady }: PDFViewerInnerProps) {
         src: file,
         tabBar: "never",
         zoom: {
-          defaultZoomLevel: ZoomMode.FitPage,
+          defaultZoomLevel: ZoomMode.FitWidth,
         },
         disabledCategories: ["annotation", "redaction", "document", "panel-comment", "page"],
       }}

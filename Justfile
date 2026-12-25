@@ -20,7 +20,8 @@ run type='dev':
 # Help
 [group('Utilities')]
 help:
-    @echo "Hello, and welcome to my portfolio site!"
+    @echo "Hello, and welcome to my portfolio site!\n"
+    @just --list
 
 # Version
 [group('Utilities')]

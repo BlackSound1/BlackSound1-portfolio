@@ -35,7 +35,7 @@ export default function ProjectSection(): ReactElement {
           link="https://github.com/BlackSound1/BlackSound1-portfolio"
           imagePath="/static/images/PortfolioScreenshot.png"
           alt="This site"
-          technologies={["TS", "NextJS", "HTML", "CSS", "NodeJS", "Jest", "CI/CD", "Playwright"]}
+          technologies={["TS", "Next.js", "HTML", "CSS", "Node.js", "Jest", "CI/CD", "Playwright"]}
           description="A simple, WIP portfolio site. You're on it now!"
         />
         <ProjectCard

@@ -40,7 +40,7 @@ export default function ColorPickerSection(): ReactElement {
                   onChange={() => CheckBoxStore.toggleIsChecked()}
                 />
                 <label className="font-semibold text-muted-foreground hover:cursor-pointer" htmlFor="sc-color-enable">
-                  Don&apos;t reload Soundcloud on color change
+                  Don&apos;t reload SoundCloud on color change
                 </label>
               </span>
               <input

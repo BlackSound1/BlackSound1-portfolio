@@ -4,7 +4,7 @@ import { render, screen } from "@testing-library/react";
 import SoundcloudEmbed from "@/components/ui/soundcloudEmbed";
 
 describe("SoundCloudEmbed", () => {
-  it("renders a Soundcloud embed", async () => {
+  it("renders a SoundCloud embed", async () => {
     render(<SoundcloudEmbed embedURL="test" />);
 
     const iframe = await screen.findByTestId("soundcloud-iframe");

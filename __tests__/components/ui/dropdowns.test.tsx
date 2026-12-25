@@ -12,7 +12,7 @@ describe("Theme and Variant Dropdowns", () => {
   });
 
   it("restores the saved theme without overwriting it in Strict Mode", async () => {
-    sessionStorage.setItem("theme", "catpuccin-mocha");
+    sessionStorage.setItem("theme", "catppuccin-mocha");
 
     render(
       <StrictMode>
@@ -24,9 +24,9 @@ describe("Theme and Variant Dropdowns", () => {
     );
 
     await waitFor(() => {
-      expect(screen.getByTestId("theme dropdown")).toHaveTextContent("Catpuccin");
+      expect(screen.getByTestId("theme dropdown")).toHaveTextContent("Catppuccin");
       expect(screen.getByTestId("variant dropdown")).toHaveTextContent("Mocha");
-      expect(sessionStorage.getItem("theme")).toBe("catpuccin-mocha");
+      expect(sessionStorage.getItem("theme")).toBe("catppuccin-mocha");
     });
   });
 
@@ -54,9 +54,9 @@ describe("Theme and Variant Dropdowns", () => {
     it("should select a theme from the dropdown", async () => {
       const dropdown = await screen.findByTestId("theme dropdown");
       fireEvent.click(dropdown);
-      const catpuccinOption = await screen.findByText(/catpuccin/i);
-      fireEvent.click(catpuccinOption);
-      const selectedTheme = await screen.findByText(/catpuccin/i);
+      const catppuccinOption = await screen.findByText(/catppuccin/i);
+      fireEvent.click(catppuccinOption);
+      const selectedTheme = await screen.findByText(/catppuccin/i);
       expect(selectedTheme).toBeInTheDocument();
     });
 
@@ -95,9 +95,9 @@ describe("Theme and Variant Dropdowns", () => {
       const themeDropdown = await screen.findByTestId("theme dropdown");
       fireEvent.click(themeDropdown);
 
-      // Select the Catpuccin theme from the theme dropdown
-      const catpuccinTheme = await screen.findByText(/catpuccin/i);
-      fireEvent.click(catpuccinTheme);
+      // Select the Catppuccin theme from the theme dropdown
+      const catppuccinTheme = await screen.findByText(/catppuccin/i);
+      fireEvent.click(catppuccinTheme);
 
       const variantDropdown = await screen.findByTestId("variant dropdown");
       fireEvent.click(variantDropdown);

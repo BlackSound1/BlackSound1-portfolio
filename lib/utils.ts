@@ -33,8 +33,8 @@ export const tagColorMap: Record<string, string[]> = {
     "#865E3C",
   ],
 
-  // Catpuccin
-  "catpuccin-latte": [
+  // Catppuccin
+  "catppuccin-latte": [
     "#dc8a78",
     "#dd7878",
     "#ea76cb",
@@ -50,7 +50,7 @@ export const tagColorMap: Record<string, string[]> = {
     "#1e66f5",
     "#7287fd",
   ],
-  "catpuccin-frappe": [
+  "catppuccin-frappe": [
     "#f2d5cf",
     "#eebebe",
     "#f4b8e4",
@@ -66,7 +66,7 @@ export const tagColorMap: Record<string, string[]> = {
     "#8caaee",
     "#babbf1",
   ],
-  "catpuccin-macchiato": [
+  "catppuccin-macchiato": [
     "#f4dbd6",
     "#f0c6c6",
     "#f5bde6",
@@ -82,7 +82,7 @@ export const tagColorMap: Record<string, string[]> = {
     "#8aadf4",
     "#b7bdf8",
   ],
-  "catpuccin-mocha": [
+  "catppuccin-mocha": [
     "#f5e0dc",
     "#f2cdcd",
     "#f5c2e7",

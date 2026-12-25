@@ -13,7 +13,7 @@ describe("Uses", () => {
 
   it("should test the paragraph", async () => {
     const p = await screen.findByRole("paragraph");
-    expect(p.textContent).toBe("This page details all the important tools and technologies I use");
+    expect(p.textContent).toBe("This page details all the important tools and technologies I use.");
   });
 
   it("should render the social links", async () => {

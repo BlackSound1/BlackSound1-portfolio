@@ -13,7 +13,7 @@ export default function Uses() {
       <Heading level={1} text="Uses" />
 
       <p className="max-w-prose text-lg leading-relaxed">
-        This page details all the important tools and technologies I use
+        This page details all the important tools and technologies I use.
       </p>
 
       <SocialLinksSection />
@@ -66,7 +66,7 @@ export default function Uses() {
         title="Music"
         list={[
           "REAPER",
-          "Amplitube 5",
+          "AmpliTube 5",
           "Kontakt",
           "Vital",
           "BBC Symphony Orchestra",
@@ -89,7 +89,7 @@ export default function Uses() {
           "PreSonus Studio 24c audio interface",
           "Logi MX Master 3S mouse",
           "Logi Z200 speakers",
-          "AKG k240 headphones",
+          "AKG K240 headphones",
           "KORG guitar tuner and metronome",
           "Nektar Impact LX25+ MIDI controller",
         ]}

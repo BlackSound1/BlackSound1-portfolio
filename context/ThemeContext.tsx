@@ -23,7 +23,7 @@ const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
 export const THEME_VARIANTS: Record<string, string[]> = {
   default: ["default"],
-  catpuccin: ["latte", "frappe", "macchiato", "mocha"],
+  catppuccin: ["latte", "frappe", "macchiato", "mocha"],
   everforest: ["light", "dark"],
   nord: ["snow storm", "polar night"],
   gruvbox: ["light", "dark"],

@@ -32,7 +32,7 @@ export default function WorkSection(): ReactElement {
             "REST",
           ]}
           description={
-            <>Helped build the next generation of North America&apos;s largest realtime captioning solution.</>
+            <>Helped build the next generation of North America&apos;s largest real-time captioning solution.</>
           }
         />
         <WorkCard
@@ -56,7 +56,7 @@ export default function WorkSection(): ReactElement {
             "Jira",
           ]}
           description={
-            <>Six consecutive fulltime internships. Developed two large internal projects with a small R&D team.</>
+            <>Six consecutive full-time internships. Developed two large internal projects with a small R&D team.</>
           }
         />
       </div>

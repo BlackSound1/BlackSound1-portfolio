@@ -5,9 +5,9 @@ interface SoundcloudProps {
 }
 
 /**
- * An `<iframe>` dedicated to a Soundcloud playlist of some of my music.
- * @param embedURL The URL to the Soundcloud embedding
- * @returns An `<iframe>` dedicated to a Soundcloud playlist of some of my music.
+ * An `<iframe>` dedicated to a SoundCloud playlist of some of my music.
+ * @param embedURL The URL to the SoundCloud embedding
+ * @returns An `<iframe>` dedicated to a SoundCloud playlist of some of my music.
  */
 export default function SoundcloudEmbed({ embedURL }: SoundcloudProps): ReactElement {
   return (

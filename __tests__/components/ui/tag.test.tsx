@@ -21,7 +21,7 @@ describe("Tag", () => {
 
 describe("_fetchRandomColor", () => {
   it("should return a proper color when theme is well-defined", () => {
-    const theme = "catpuccin-latte";
+    const theme = "catppuccin-latte";
     const color = _fetchRandomColor(theme);
     expect(color).toBeDefined();
     expect(color.length).toBeGreaterThan(0);

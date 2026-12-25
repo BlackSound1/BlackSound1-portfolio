@@ -9,8 +9,8 @@ import { useAccent } from "@/context/AccentContext";
 import { CheckBoxStore } from "@/stores/colorCheckboxStore";
 
 /**
- * A section element containing a card with a Soundcloud playlist player with some of my music.
- * @returns A section element containing a card with a Soundcloud playlist player with some of my music.
+ * A section element containing a card with a SoundCloud playlist player with some of my music.
+ * @returns A section element containing a card with a SoundCloud playlist player with some of my music.
  */
 export default function MusicSection(): ReactElement {
   const isChecked = useSyncExternalStore(CheckBoxStore.subscribe, CheckBoxStore.getIsChecked, () => false);

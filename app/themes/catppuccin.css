@@ -1,4 +1,4 @@
-:root[data-theme="catpuccin-latte"] {
+:root[data-theme="catppuccin-latte"] {
   --text: #4c4f69;
   --background: #e6e9ef;
   --card-foreground: var(--text);
@@ -39,7 +39,7 @@
   }
 }
 
-:root[data-theme="catpuccin-frappe"] {
+:root[data-theme="catppuccin-frappe"] {
   --text: #c6d0f5;
   --background: #292c3c;
   --card-foreground: var(--text);
@@ -80,7 +80,7 @@
   }
 }
 
-:root[data-theme="catpuccin-macchiato"] {
+:root[data-theme="catppuccin-macchiato"] {
   --text: #cad3f5;
   --background: #1e2030;
   --card-foreground: var(--text);
@@ -121,7 +121,7 @@
   }
 }
 
-:root[data-theme="catpuccin-mocha"] {
+:root[data-theme="catppuccin-mocha"] {
   --text: #cdd6f4;
   --background: #181825;
   --card-foreground: var(--text);

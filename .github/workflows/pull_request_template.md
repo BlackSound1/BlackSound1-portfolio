@@ -8,6 +8,10 @@ Background on why this PR/ branch exists.
 
 A bullet-point list of things that changed with this branch.
 
+### Version Bump
+
+Each PR must bump the semver version of this project.
+
 ## Testing
 
 Steps taken to test this branch.

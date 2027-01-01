@@ -29,8 +29,8 @@ function PDFSkeleton(): ReactElement {
       aria-label="Loading PDF viewer"
       data-testid="pdf-skeleton"
     >
-      <div className="bg-muted h-8 w-2/3 rounded-md" />
-      <div className="bg-muted flex-1 rounded-md" />
+      <div className="bg-muted h-8 w-2/3" />
+      <div className="bg-muted flex-1" />
       <span className="sr-only">Loading PDF viewer...</span>
     </div>
   );
@@ -47,11 +47,11 @@ export default function PDF_Viewer({ file }: PDF_Props): ReactElement {
   return (
     <Card
       className="py-0 bg-mantle hover:border-accent focus-visible:border-accent group flex flex-col
-                 overflow-hidden rounded-xl border shadow-lg transition-all duration-200 hover:shadow-xl focus:outline-none"
+                 overflow-hidden border shadow-lg transition-all duration-200 hover:shadow-xl focus:outline-none"
       data-testid="pdf viewer card"
     >
       <CardContent className="px-0">
-        <CardDescription className="relative h-200 overflow-hidden rounded-xl shadow-lg">
+        <CardDescription className="relative h-200 overflow-hidden shadow-lg">
           {!ready && <PDFSkeleton />}
           <div className={`h-full transition-opacity duration-300 ${ready ? "opacity-100" : "opacity-0"}`}>
             <PDFViewerInner file={file} onReady={() => setReady(true)} />

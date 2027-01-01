@@ -37,7 +37,7 @@ export default function Tag({ lang }: TagProps): ReactElement {
 
   return (
     <span
-      className="bg-[#eee] tag rounded-2xl px-2 py-1 font-semibold font-mono"
+      className="bg-[#eee] tag px-2 py-1 font-semibold font-mono"
       style={{ color: color }}
       data-testid="tag"
     >

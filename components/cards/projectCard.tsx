@@ -47,7 +47,7 @@ export default function ProjectCard({
       data-testid="project link"
     >
       <Card
-        className="bg-mantle hover:border-accent focus-visible:border-accent group h-full flex flex-col overflow-hidden rounded-xl border shadow-lg transition-all duration-200 hover:shadow-xl focus:outline-none"
+        className="bg-mantle hover:border-accent focus-visible:border-accent group h-full flex flex-col overflow-hidden border shadow-lg transition-all duration-200 hover:shadow-xl focus:outline-none"
         data-testid="project card"
       >
         <CardHeader>

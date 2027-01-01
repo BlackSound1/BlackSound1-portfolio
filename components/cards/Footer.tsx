@@ -12,7 +12,7 @@ export default function Footer(): ReactElement {
   return (
     <Card
       id="footer"
-      className="bg-mantle hover:border-accent focus-visible:border-accent group h-full flex flex-col overflow-hidden rounded-xl border shadow-lg transition-all duration-200 hover:shadow-xl focus:outline-none"
+      className="bg-mantle hover:border-accent focus-visible:border-accent group h-full flex flex-col overflow-hidden border shadow-lg transition-all duration-200 hover:shadow-xl focus:outline-none"
       data-testid="footer"
     >
       <CardContent>

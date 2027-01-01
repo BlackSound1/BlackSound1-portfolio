@@ -17,7 +17,7 @@ interface LinkCardProps {
  */
 export default function LinkCard({ links }: LinkCardProps) {
   return (
-    <Card className="mb-4 bg-mantle hover:border-accent focus-visible:border-accent group block overflow-hidden rounded-xl border shadow-lg transition-all duration-200 hover:shadow-xl focus:outline-none">
+    <Card className="mb-4 bg-mantle hover:border-accent focus-visible:border-accent group block overflow-hidden border shadow-lg transition-all duration-200 hover:shadow-xl focus:outline-none">
       <CardContent>
         <ul className="flex flex-col gap-4">
           {links.map((link) => {

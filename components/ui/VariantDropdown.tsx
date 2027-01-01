@@ -47,7 +47,7 @@ export default function VariantDropdown(): ReactElement {
       >
         <button
           type="button"
-          className="dropdown-button inline-flex justify-center w-full rounded-md border border-gray-300 shadow-sm px-4 py-2 bg-white text-sm font-medium text-black hover:bg-gray-50"
+          className="dropdown-button inline-flex justify-center w-full border border-gray-300 shadow-sm px-4 py-2 bg-white text-sm font-medium text-black hover:bg-gray-50"
           onClick={toggleDropdown}
           data-testid="variant dropdown"
         >

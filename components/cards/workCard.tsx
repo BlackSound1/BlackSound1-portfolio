@@ -36,7 +36,7 @@ export default function WorkCard({ company, title, time, technologies, descripti
       aria-label={company}
     >
       <Card
-        className="mb-4 bg-mantle hover:border-accent focus-visible:border-accent group block overflow-hidden rounded-xl border shadow-lg transition-all duration-200 hover:shadow-xl focus:outline-none"
+        className="mb-4 bg-mantle hover:border-accent focus-visible:border-accent group block overflow-hidden border shadow-lg transition-all duration-200 hover:shadow-xl focus:outline-none"
         data-testid="work card"
       >
         <CardHeader>
